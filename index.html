@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amaan Hussain Portfolio</title>
+<meta name="description" content="Copywriting portfolio of Amaan Hussain: website copy, SEO blogs, ad copy and emails for fintech, real estate, SaaS and ecommerce brands.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a writer's personal site, confident and tidy
+   IDEA an editor's proof sheet: real lines from the work, marked up in blue pencil and highlighter
+   PICTURE a large tilted proof page carrying headlines Amaan wrote, with pencil circles, ticks and margin notes
+   COLOUR pure white paper, near-black ink, blue pencil #2340ff as support, highlighter yellow #ffe14d as accent
+   TYPE Archivo wide 800 for display, Source Serif 4 for reading, Caveat for pencil notes only
+   LAYOUT laptop: name and intro left, proof sheet right; work grid below with filters; phone: name, sheet, buttons, then work */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#14161c,#eef0f4);--soft:light-dark(#555b66,#a9afba);--line:light-dark(#e3e5ea,#2a2e37);--panel:light-dark(#f4f5f8,#171a21);--blue:light-dark(#2340ff,#7d8cff);--blueInk:#ffffff;--hi:#ffe14d;--paper:light-dark(#ffffff,#1b1f27);--paperInk:light-dark(#14161c,#eef0f4)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:Archivo,"Helvetica Neue",Arial,sans-serif;font-stretch:112%;letter-spacing:-.02em;line-height:1.05;margin:0}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:12px max(5vw,16px)}
+.logo{font-family:Archivo,sans-serif;font-weight:800;font-stretch:112%;text-decoration:none;font-size:18px}
+.logo span{color:var(--blue)}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 18px;list-style:none;margin:0;padding:0;font-family:Archivo,sans-serif;font-size:15px}
+nav ul a{text-decoration:none;padding:8px 0;display:inline-block}
+nav ul a:hover{color:var(--blue)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(46px,7.4vw,92px);font-weight:850}
+.role{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(20px,2.2vw,26px);margin:14px 0 18px;color:var(--blue)}
+.lede{font-size:18px;max-width:34em;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font-family:Archivo,sans-serif;font-weight:700;font-size:16px;text-decoration:none;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.sheet{position:relative;aspect-ratio:600/520}
+.sheet svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-top:clamp(28px,4vw,56px)}
+.facts div{padding:18px 16px 18px 0}
+.facts b{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-size:clamp(28px,3.4vw,40px);font-weight:800;line-height:1.1;white-space:nowrap}
+.facts span{font-size:15px;color:var(--soft)}
+.facts span a{display:inline-block;margin-top:2px;font:700 14px Archivo,sans-serif;color:var(--blue);text-decoration:none}
+.facts span a:hover{text-decoration:underline}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 32px;margin-bottom:28px}
+.sec-head h2{font-size:clamp(34px,4.4vw,52px);font-weight:800}
+.sec-head p{margin:10px 0 0;max-width:36em;color:var(--soft)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{font:600 15px Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tabs button:hover{border-color:var(--ink)}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs i{font-style:normal;opacity:.6;margin-left:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:22px}
+.card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg);text-decoration:none;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:var(--ink)}
+.cover{height:150px;position:relative;display:flex;align-items:flex-end;padding:16px 18px}
+.cover svg{position:absolute;right:14px;top:14px;width:96px;height:96px}
+.cover .client{position:relative;font-family:Archivo,sans-serif;font-stretch:115%;font-weight:800;font-size:24px;line-height:1.05;max-width:70%}
+.t-web .cover{background:#2340ff;color:#fff}
+.t-blog .cover{background:var(--ink);color:var(--bg)}
+.t-ad .cover{background:var(--hi);color:#14161c}
+.t-product .cover{background:light-dark(#fff3c2,#3a3215);color:light-dark(#5c4700,#ffe58a)}
+.t-video .cover{background:light-dark(#dfe4ff,#232a52);color:light-dark(#1a2bb8,#c9d0ff)}
+.t-email .cover{background:var(--panel);color:var(--ink)}
+.body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.meta{font:600 14px Archivo,sans-serif;color:var(--soft)}
+.card h3{font-size:20px;font-weight:750;font-stretch:105%;line-height:1.2}
+.card p{margin:0;font-size:16px;color:var(--soft)}
+.go{margin-top:auto;padding-top:8px;font:700 15px Archivo,sans-serif;color:var(--blue)}
+.feature{background:#2340ff;color:#fff}
+.feature .inner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:start}
+.feature h2{font-size:clamp(34px,4.4vw,52px);font-weight:800}
+.feature p{font-size:18px;margin:16px 0 0}
+.lines{display:grid;gap:14px}
+.line{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:18px 20px}
+.fmt{display:inline-block;font:700 13px Archivo,sans-serif;background:#fff;color:#2340ff;border-radius:999px;padding:3px 10px;margin-bottom:10px}
+.line q{display:block;font-family:Archivo,sans-serif;font-stretch:110%;font-weight:800;font-size:clamp(20px,2.2vw,25px);line-height:1.2;quotes:none}
+.line small{display:block;margin-top:8px;font:600 14px Archivo,sans-serif;opacity:.85}
+.line a{color:#fff;font-weight:700}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.revs figure{margin:0;padding:26px 24px 22px;border-radius:14px;background:var(--panel);display:flex;flex-direction:column;gap:18px}
+.revs figure::before{content:"★★★★★";color:#e0a800;font-size:18px;letter-spacing:2px}
+.revs blockquote{margin:0;font:600 clamp(19px,1.8vw,22px)/1.35 "Source Serif 4",Georgia,serif;flex:1}
+.revs figcaption{display:grid;gap:2px;font:14px Archivo,sans-serif;color:var(--soft)}
+.revs figcaption b{color:var(--ink);font-size:15px}
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
+@media(min-width:1000px){.svc{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:minmax(0,1fr)}}
+.svc div{border-top:2px solid var(--ink);padding:18px 0 26px}
+.svc h3{font-size:22px;font-weight:750;margin-bottom:8px}
+.svc p{margin:0;color:var(--soft);font-size:16px}
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,64px)}
+.about p{margin:0 0 16px;font-size:18px}
+.about h2{font-size:clamp(34px,4.4vw,52px);font-weight:800}
+.note{font-family:Caveat,cursive;font-size:28px;color:var(--blue);margin-top:14px;line-height:1.2}
+.tlabel{margin:22px 0 0;font:700 15px Archivo,sans-serif}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding:0;list-style:none}
+.tags li{font:600 14px Archivo,sans-serif;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px}
+.contact{background:var(--ink);color:var(--bg)}
+.contact .inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.direct{margin:28px 0 0;display:grid;gap:14px}
+.direct div{display:grid;gap:2px}
+.direct dt{font:600 14px Archivo,sans-serif;opacity:.7}
+.direct dd{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font:700 clamp(18px,2vw,22px) Archivo,sans-serif;overflow-wrap:anywhere}
+.direct a{text-decoration-thickness:1px;text-underline-offset:4px}
+.copy{font:600 14px Archivo,sans-serif;min-height:36px;padding:0 14px;border-radius:999px;border:1.5px solid color-mix(in srgb,var(--bg) 45%,transparent);background:transparent;color:var(--bg);cursor:pointer}
+.copy:hover{border-color:var(--bg)}
+.contact .upw{margin-top:22px;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);font:16px/1.5 Archivo,sans-serif}
+.upw a{font-weight:700;color:#ffe14d;text-underline-offset:4px}
+.form{background:var(--bg);color:var(--ink);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;gap:6px}
+.form label{font:600 15px Archivo,sans-serif;margin-top:10px}
+.form label:first-child{margin-top:0}
+.form input,.form textarea{font:16px/1.5 "Source Serif 4",Georgia,serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;width:100%;min-height:46px}
+.form textarea{resize:vertical}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.form ::placeholder{color:var(--soft);opacity:.75}
+.send{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.contact .form .btn{border-color:var(--ink)}
+.contact .form .btn.main{background:#1fa855;border-color:#1fa855;color:#fff}
+.contact .hint{margin:6px 0 0;font:14px/1.4 Archivo,sans-serif;color:var(--soft);max-width:none}
+.contact h2{font-size:clamp(38px,5vw,64px);font-weight:850}
+.contact p{font-size:18px;margin:18px 0 0;max-width:32em}
+.contact .btn{border-color:var(--bg)}
+.contact .btn.main{background:var(--hi);color:#14161c;border-color:var(--hi)}
+footer{padding:22px max(5vw,16px);font:14px Archivo,sans-serif;color:var(--soft);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+@media(max-width:860px){.hero,.feature .inner,.about,.contact .inner{grid-template-columns:minmax(0,1fr)}.sheet{max-width:560px}}
+@media(max-width:600px){body{font-size:16px}.lede,.about p,.feature p,.contact p{font-size:17px}nav ul{gap:2px 14px;font-size:14px}.cover{height:130px}.cover svg{width:80px;height:80px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn{transition:none}.card:hover,.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="logo" href="#top">Amaan Hussain<span>.</span></a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="band" id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Amaan Hussain</h1>
+        <p class="role">Copywriter and SEO content writer</p>
+        <p class="lede">I write websites, blogs, ads, emails and short video scripts for fintech, real estate, SaaS and ecommerce brands. The copy is clear enough for a busy reader, and structured well enough to show up on Google and in AI answers.</p>
+        <div class="btns">
+          <a class="btn main" href="#work">See the work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="sheet" role="img" aria-label="A proof sheet of headlines Amaan wrote, marked up in blue pencil and highlighter">
+        <svg viewBox="0 0 600 520" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <defs>
+            <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#14161c" flood-opacity=".16"/></filter>
+          </defs>
+          <g transform="rotate(-2.5 300 260)">
+            <rect x="70" y="28" width="470" height="470" rx="6" fill="var(--panel)" transform="rotate(5 305 263)"/>
+            <rect x="50" y="20" width="490" height="480" rx="6" fill="var(--paper)" stroke="var(--line)" filter="url(#sh)"/>
+            <g font-family="Archivo, Arial, sans-serif" fill="var(--soft)" font-size="13" font-weight="600">
+              <text x="80" y="56">Proof sheet</text>
+              <text x="510" y="56" text-anchor="end">Lines from shipped work</text>
+            </g>
+            <line x1="80" y1="68" x2="510" y2="68" stroke="var(--paperInk)" stroke-width="2"/>
+            <rect x="76" y="168" width="400" height="28" rx="4" fill="#ffe14d" opacity=".85" transform="rotate(-1 276 182)"/>
+            <g font-family="Archivo, Arial, sans-serif" font-weight="800" fill="var(--paperInk)">
+              <text x="80" y="122" font-size="32">Once approved,</text>
+              <text x="80" y="156" font-size="32">always available.</text>
+              <text x="80" y="190" font-size="23" fill="#14161c">What you see is what you pay.</text>
+              <text x="80" y="266" font-size="30">Brands that move.</text>
+              <text x="80" y="346" font-size="23">Know what customers want.</text>
+              <text x="80" y="378" font-size="23">Know what to do next.</text>
+              <text x="80" y="440" font-size="23">Beyond property. Selling Dubai lifestyle.</text>
+            </g>
+            <g font-family="Archivo, Arial, sans-serif" font-size="13" font-weight="600" fill="var(--soft)">
+              <text x="80" y="214">NovaMoney, fintech</text>
+              <text x="80" y="304">Emrix Media, creative agency</text>
+              <text x="80" y="402">Purples, SaaS</text>
+              <text x="80" y="464">Nouba Real Estate, property</text>
+            </g>
+            <g fill="none" stroke="var(--blue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="208" cy="255" rx="150" ry="30" transform="rotate(-3 208 255)"/>
+              <path d="M82 448 Q260 458 492 444"/>
+              <path d="M478 122 l10 12 l22 -28"/>
+              <path d="M484 374 l10 12 l22 -28"/>
+              
+            </g>
+            <g font-family="Caveat, cursive" font-size="26" fill="var(--blue)">
+              <text x="414" y="134">keep</text>
+              <text x="376" y="306">short wins</text>
+              <text x="420" y="404">clear</text>
+              <text x="420" y="482">on brand</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </div>
+    <div class="facts" id="facts"></div>
+  </div>
+</header>
+
+<section class="band" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2 id="work-h">Selected work</h2>
+        <p>Published articles, live websites, product pages, ad creative, video scripts and email drafts. Open any card to see the full piece.</p>
+      </div>
+      <div class="tabs" role="group" aria-label="Filter work by type" id="tabs"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band feature" aria-labelledby="nova-h">
+  <div class="wrap inner">
+    <div>
+      <h2 id="nova-h">One fintech brand, three formats</h2>
+      <p>NovaMoney is an SECP-regulated digital credit line in Pakistan. I write its website pages, blog and ad copy. Each format has a different job, but the voice stays the same: calm, direct, and upfront about cost.</p>
+    </div>
+    <div class="lines">
+      <div class="line"><span class="fmt">Website</span><q>A homepage that answers three questions fast: how much you can borrow, how quickly, and what it costs.</q><small><a href="https://novamoney.pk/" target="_blank" rel="noopener">Visit novamoney.pk</a></small></div>
+      <div class="line"><span class="fmt">Blog</span><q>A plain-language guide to credit lines, with worked examples in rupees.</q><small><a href="https://novamoney.pk/blog/what-is-a-credit-line" target="_blank" rel="noopener">Read the guide</a></small></div>
+      <div class="line"><span class="fmt">Ads</span><q>Eleven story ads, one hook each, like “Book the trip you keep postponing.”</q><small><a href="https://www.figma.com/design/xbso7oaiR83BBrVuOn4zT9/NovaMoney-%E2%80%94-Fintech-Creative-Review--Top-20---Worst-20-?node-id=370-2&amp;t=doWKihJUnhlPJo4w-1" target="_blank" rel="noopener">View the ads in Figma</a></small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="rev-h">What clients say</h2><p>Unedited lines from 5-star reviews on Upwork.</p></div><a class="btn" href="https://www.upwork.com/freelancers/amaanhussain402" target="_blank" rel="noopener">Read all reviews ↗</a></div>
+    <div class="revs">
+      <figure><blockquote>The wording was clear and natural, allowing users to know what to do next.</blockquote><figcaption><b>UX copy for a website and mobile app</b><span>Upwork, November 2026</span></figcaption></figure>
+      <figure><blockquote>Amaan did an outstanding job creating SEO blogs and product descriptions for our Shopify and Amazon stores.</blockquote><figcaption><b>SEO blogs and product descriptions</b><span>Upwork, November 2025</span></figcaption></figure>
+      <figure><blockquote>He has great writing, a fast turnaround, and is communicative.</blockquote><figcaption><b>SEO financial glossary article</b><span>Upwork, January 2023</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services" aria-labelledby="svc-h" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><h2 id="svc-h">What I write</h2><p>Each piece starts with who will read it and what they should do next.</p></div></div>
+    <div class="svc">
+      <div><h3>Website copy</h3><p>Homepages, service pages and landing pages that say what you do in the first line and give people a reason to stay for the second.</p></div>
+      <div><h3>SEO blogs and guides</h3><p>Long-form articles built around search intent, with clean headings, FAQs and the details buyers actually check before they decide.</p></div>
+      <div><h3>AEO, GEO and LLMO content</h3><p>Content structured so ChatGPT, Perplexity and Google's AI Overviews can lift a clear, accurate answer and credit your brand for it.</p></div>
+      <div><h3>Ad copy</h3><p>Hooks, headlines and short body copy for paid social and display, written in batches so there's always a next version to test.</p></div>
+      <div><h3>Email campaigns</h3><p>Sale and launch emails with subject lines that state the offer, dates and terms up front.</p></div>
+      <div><h3>Video scripts</h3><p>Scripts for YouTube Shorts, TikTok and Reels that grab attention in the opening second, explain one idea fast, and keep people watching.</p></div>
+      <div><h3>Product descriptions</h3><p>Shopify and Amazon listings that answer buyers' questions, use the words they search with, and get to the point.</p></div>
+      <div><h3>App and UX copy</h3><p>App Store and Google Play listings, onboarding screens, error messages and push notifications, in English or Urdu.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="about" aria-labelledby="about-h" style="background:var(--panel)">
+  <div class="wrap about">
+    <div>
+      <h2 id="about-h">About me</h2>
+      <p class="note">Write for the reader first. The rankings tend to follow.</p>
+      <p class="tlabel">Industries I've worked in</p>
+      <ul class="tags">
+        <li>Fintech and finance</li><li>Accounting</li><li>B2B SaaS</li><li>Mobile apps and tech</li><li>Real estate, including UAE</li><li>Ecommerce and retail</li><li>Beauty and skincare</li><li>Construction and interior design</li><li>Health and wellness</li><li>Food and hospitality</li><li>Events</li><li>Education</li><li>Science</li><li>Travel</li><li>Digital marketing</li>
+      </ul>
+    </div>
+    <div>
+      <p>I'm Amaan, a copywriter and SEO specialist based in Islamabad, Pakistan. For about five years I've written for fintech apps, Dubai property firms, building suppliers, creative agencies, SaaS startups and online stores, mostly as a remote freelancer, and the list of industries keeps growing.</p>
+      <p>On Upwork I hold a 100% Job Success Score. Clients have included NovaMoney, George Group, Nouba Real Estate, Emeralds Media, Media Sniffers and Careapex.</p>
+      <p>Most of my briefs come down to one of three jobs: rank for a search, explain something people find confusing, or get a click. I'm happy to take on any of them, and I'm open to freelance projects as well as full-time remote roles.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact" aria-labelledby="contact-h">
+  <div class="wrap inner">
+    <div>
+      <h2 id="contact-h">Have something that needs writing?</h2>
+      <p>Send me the brief, the audience and the deadline. I'll tell you how I'd approach it and what it would take.</p>
+      <dl class="direct">
+        <div><dt>Email</dt><dd><a href="mailto:amaanhussain402402@gmail.com">amaanhussain402402@gmail.com</a> <button type="button" class="copy" id="copy-email" data-v="amaanhussain402402@gmail.com">Copy</button></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/923175055302" target="_blank" rel="noopener">+92 317 5055302</a> <button type="button" class="copy" id="copy-wa" data-v="+923175055302">Copy</button></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/amaanhussain-seo/" target="_blank" rel="noopener">linkedin.com/in/amaanhussain-seo</a></dd></div>
+      </dl>
+      <p class="upw">Prefer to hire through Upwork? I'm available there too. <a href="https://www.upwork.com/freelancers/amaanhussain402" target="_blank" rel="noopener">View my Upwork profile ↗</a></p>
+    </div>
+    <form class="form" id="cform" novalidate>
+      <label for="f-name">Your name</label>
+      <input id="f-name" name="name" autocomplete="name" placeholder="Sara Khan">
+      <label for="f-from">Company or role</label>
+      <input id="f-from" name="company" autocomplete="organization" placeholder="Marketing lead at a fintech startup">
+      <label for="f-msg">What do you need written?</label>
+      <textarea id="f-msg" name="message" rows="4" placeholder="Five landing pages for a product launch in March."></textarea>
+      <div class="send">
+        <a class="btn main" id="send-wa" href="https://wa.me/923175055302" target="_blank" rel="noopener">Send on WhatsApp</a>
+        <a class="btn" id="send-mail" href="mailto:amaanhussain402402@gmail.com">Send by email</a>
+      </div>
+      <p class="hint" id="hint">Your message opens in WhatsApp or your email app, ready to send.</p>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>Amaan Hussain, copywriter. Islamabad, Pakistan.</span><span>Open to remote work with clients anywhere.</span></div></footer>
+
+<script>
+{
+const TYPES = {web:"Website copy", blog:"Blogs", product:"Product descriptions", ad:"Ad copy", video:"Video scripts", email:"Emails"};
+
+const WORK = [
+  {t:"web", client:"NovaMoney", ind:"Fintech, Pakistan", title:"Homepage for a digital credit line", note:"Short, calm lines that explain borrowing up to PKR 250,000, free transfers and pricing with no hidden fees.", url:"https://novamoney.pk/"},
+  {t:"web", client:"Purples", ind:"SaaS, consumer intelligence", title:"Website for an AI insights platform", note:"Positioning for beauty, food and fashion brands. Built around one promise: you approve every fix before it goes live.", url:"https://purples.ai/"},
+  {t:"web", client:"Nouba Real Estate", ind:"Property, Dubai", title:"Website for a Dubai property brokerage", note:"Copy aimed at overseas investors, covering roadshows, investor trips and the case for buying in Dubai.", url:"https://noubarealestate.com/"},
+  {t:"web", client:"Emrix Media", ind:"Creative agency, Islamabad", title:"Agency website", note:"A bold, short-line voice for a team that does branding, websites, video and SEO under one roof.", url:"https://emrixmedia.com/"},
+  {t:"web", client:"DX Creativ", ind:"Digital marketing, Dubai", title:"Agency homepage with local SEO", note:"Service copy for a Dubai agency, written to rank for local searches and backed by its own client results.", url:"https://dxcreativ.com/"},
+  {t:"web", client:"Careapex", ind:"Skin and hair care", title:"Store copy for a skincare brand", note:"Copy for an online beauty store in Pakistan, built around trust: cash on delivery, authentic products and easy returns.", url:"https://careapexhealth.com/"},
+  {t:"blog", client:"NovaMoney", ind:"Fintech", title:"What is a credit line? A simple guide for Pakistan", note:"Explains revolving credit with rupee examples and shows how it differs from a loan or a credit card.", url:"https://novamoney.pk/blog/what-is-a-credit-line"},
+  {t:"blog", client:"George Group", ind:"Building materials, US buyers", title:"Hurricane windows: US vs China cost and buying guide", note:"About 1,500 words on comparing quotes like for like, Florida Product Approval vs Miami-Dade NOA, and delivered cost.", url:"https://georgeonestop.com/hurricane-windows-2026-us-vs-china-price-quality-guide/"},
+  {t:"blog", client:"George Group", ind:"Lighting, US projects", title:"Top 5 outdoor lighting companies for 2026 villa and hotel projects", note:"Opens with a buyer's checklist for UL/ETL, Dark Sky and coastal durability, then compares five suppliers.", url:"https://georgeonestop.com/top-5-outdoor-lighting-companies-for-2026-villa-hotel-projects/"},
+  {t:"blog", client:"George Group", ind:"Architecture and interiors", title:"5 types of bay windows for modern homes, villas and hotels", note:"Written for architects and developers: five window types, what drives the cost, and treatment ideas.", url:"https://georgeonestop.com/bay-windows-5-types-for-modern-homes-villas-hotels/"},
+  {t:"blog", client:"Nouba Real Estate", ind:"Property, Dubai", title:"Business Bay real estate guide 2026", note:"Prices, off-plan vs ready units, fees and the 2030 outlook, written to turn readers into consultation calls.", url:"https://noubarealestate.com/business-bay-real-estate-guide-2026/"},
+  {t:"blog", client:"Nouba Real Estate", ind:"Property, Dubai", title:"Tilal Binghatti villas investment guide", note:"About 1,000 words on Binghatti's first villa community: layouts, location, buying process and ROI.", url:"https://noubarealestate.com/tilal-binghatti-dubai-villas/"},
+  {t:"blog", client:"Careapex", ind:"Skincare, Pakistan", title:"Sunscreen vs sunblock: which one is better?", note:"Explains chemical vs mineral protection and SPF in plain terms, with a comparison table and FAQs.", url:"https://careapexhealth.com/blogs/news/sunscreen-vs-sunblock-which-one-is-better"},
+  {t:"blog", client:"Careapex", ind:"Skincare, Pakistan", title:"Best sunscreen for oily skin in Pakistan", note:"A buyer's guide shaped around Pakistan's heat and humidity, from picking a formula to a simple daily routine.", url:"https://careapexhealth.com/blogs/news/best-sunscreen-for-oily-skin-pakistan"},
+  {t:"blog", client:"Careapex", ind:"Skincare, Pakistan", title:"Dry skin routine in Pakistan", note:"Morning and night routines, winter care and common mistakes, with references to AAD and NHS guidance.", url:"https://careapexhealth.com/blogs/news/dry-skin-routine-in-pakistan"},
+  {t:"blog", client:"Vapes Direct", ind:"Ecommerce, Pakistan", title:"A guide to choosing your first disposable vape", note:"A beginner's buying guide that walks through six factors, from strength and flavour to battery life and budget.", url:"https://vapesdirect.pk/a-comprehensive-guide-to-choosing-your-first-disposable-vape/"},
+  {t:"product", client:"Careapex", ind:"Skincare product page", title:"HydroCare Moisturizing Lotion", note:"A full product page: benefits, who it suits, how to use it, FAQs and precautions, with careful claims and no medical promises.", url:"https://careapexhealth.com/products/hydrocare-moisturizing-lotion-120ml"},
+  {t:"product", client:"Careapex", ind:"Skincare product page", title:"HelioCare Sun Block SPF60", note:"Short, scannable copy on features, skin types, benefits and when to reapply.", url:"https://careapexhealth.com/products/heliocare-sun-block-spf60"},
+  {t:"product", client:"Vapes Direct", ind:"Ecommerce product page", title:"Uwell Caliburn G5 Lite pod kit", note:"Feature-by-feature copy for a pod kit, with a what's-in-the-box list and five buyer FAQs.", url:"https://vapesdirect.pk/products/uwell-caliburn-g5-lite"},
+  {t:"ad", client:"NovaMoney", ind:"Fintech ads", title:"NovaMoney story ads", note:"Eleven vertical ads for a credit line app, each with its own hook, from \u201cGo wherever the day takes you\u201d to \u201cTurn your wishlist into a checklist.\u201d", url:"https://www.figma.com/design/xbso7oaiR83BBrVuOn4zT9/NovaMoney-%E2%80%94-Fintech-Creative-Review--Top-20---Worst-20-?node-id=370-2&t=doWKihJUnhlPJo4w-1"},
+  {t:"video", client:"Cutaway Lab", ind:"Science, YouTube Shorts", title:"Your Gut Bacteria Are Eating You", note:"A 3D x-ray Short about the bacteria living in your gut, opening on a line built to stop the scroll.", url:"https://www.youtube.com/shorts/IppKNxkI_Kw"},
+  {t:"video", client:"Cutaway Lab", ind:"Science, YouTube Shorts", title:"Instant Noodles Are Still in Your Stomach", note:"Follows a bowl of instant noodles through digestion, shown inside a 3D x-ray body.", url:"https://www.youtube.com/shorts/OQaeOx01J2Q"},
+  {t:"video", client:"Cutaway Lab", ind:"Science, YouTube Shorts", title:"Why Chili Feels Like Fire (It's Not)", note:"Explains why chili burns your mouth when there's no heat involved at all.", url:"https://www.youtube.com/shorts/gJM9e3tx0Yk"},
+  {t:"video", client:"Cutaway Lab", ind:"My own science channel", title:"The Cutaway Lab channel", note:"A faceless channel I script and run, with 20+ Shorts that cut open the human body and everyday things in 3D x-ray.", url:"https://www.youtube.com/@cutaway.lab3d"},
+  {t:"email", client:"Vapes Direct", ind:"Ecommerce email", title:"Cricket World Cup sale", note:"A 50% off campaign tied to the 2023 Cricket World Cup. Subject: “Vapes Direct Is Hitting Out of the Park.”", url:"https://docs.google.com/document/d/1K-XyI9CLjWbYt0aDK30uCQXqvKoj8X_tfOPEUJoNGQA/edit?usp=sharing"},
+  {t:"email", client:"Vapes Direct", ind:"Ecommerce email", title:"Flat 50% Mega Sale, with social caption", note:"A nine-day sale email that opens on a hook and states the dates early, plus a matching social caption.", url:"https://docs.google.com/document/d/1VNhjymNVqhs6MToCSlmgpZxMFK_-7LEIOYRAoIHKN6M/edit?usp=sharing"},
+  {t:"email", client:"Vapes Direct", ind:"Ecommerce email", title:"Azadi sale for Independence Day", note:"A holiday campaign: 25% off everything from 11 to 20 August, with the accessories exclusion stated in the subject line.", url:"https://docs.google.com/document/d/1pA4GfyTnIGor1ZSpUILTAxSTnSBH6XL6RGADjQ-sej0/edit?usp=sharing"}
+];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+
+const ART = {
+  web:'<svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><rect x="6" y="14" width="84" height="66" rx="7"/><path d="M6 28h84"/><circle cx="16" cy="21" r="1.5" fill="currentColor"/><circle cx="24" cy="21" r="1.5" fill="currentColor"/><path d="M18 44h44M18 54h30"/><rect x="18" y="63" width="22" height="9" rx="4.5" fill="currentColor" stroke="none"/></svg>',
+  blog:'<svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M22 8h38l16 16v64H22z"/><path d="M60 8v16h16"/><path d="M32 40h34M32 50h34M32 60h34M32 70h20"/><path d="M32 30h16" stroke-width="5"/></svg>',
+  ad:'<svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><rect x="26" y="6" width="44" height="84" rx="9"/><rect x="33" y="20" width="30" height="30" rx="3" fill="currentColor" opacity=".18" stroke="none"/><path d="M33 58h30M33 66h18"/><path d="M40 80h16"/></svg>',
+  product:'<svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M16 34h64l-6 52H22z"/><path d="M34 34v-8a14 14 0 0 1 28 0v8"/><path d="M34 56h28M34 66h18"/></svg>',
+  video:'<svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><rect x="28" y="6" width="40" height="84" rx="8"/><path d="M42 36v24l20-12z" fill="currentColor" stroke="none"/><path d="M36 76h24" stroke-linecap="round"/></svg>',
+  email:'<svg viewBox="0 0 96 96" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><rect x="8" y="20" width="80" height="56" rx="6"/><path d="M8 26l40 28 40-28"/><circle cx="78" cy="22" r="12" fill="#ffe14d" stroke="none"/><text x="78" y="27" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="14" fill="#14161c" stroke="none">%</text></svg>'
+};
+
+const card = w => `<a class="card t-${w.t}" href="${esc(w.url)}" target="_blank" rel="noopener">
+  <div class="cover">${ART[w.t]}<span class="client">${esc(w.client)}</span></div>
+  <div class="body"><span class="meta">${esc(w.ind)}</span><h3>${esc(w.title)}</h3><p>${esc(w.note)}</p><span class="go">${w.t==="ad"?"View the ads in Figma":w.t==="product"?"See the product page":w.t==="video"?(w.url.includes("/shorts/")?"Watch the Short":"Visit the channel"):w.t==="email"?"Read the email":w.t==="web"?"Visit the site":"Read the article"} ↗</span></div>
+</a>`;
+
+const grid = document.getElementById("grid");
+const tabs = document.getElementById("tabs");
+const keys = ["all", ...Object.keys(TYPES)];
+const count = k => k==="all" ? WORK.length : WORK.filter(w => w.t===k).length;
+tabs.innerHTML = keys.map(k => `<button type="button" id="tab-${k}" data-k="${k}" aria-pressed="${k==="all"}">${k==="all"?"All work":TYPES[k]}<i>${count(k)}</i></button>`).join("");
+const show = k => {
+  grid.innerHTML = WORK.filter(w => k==="all" || w.t===k).map(card).join("");
+  for (const b of tabs.querySelectorAll("button")) b.setAttribute("aria-pressed", String(b.dataset.k===k));
+};
+tabs.addEventListener("click", e => { const b = e.target.closest("button"); if (b) show(b.dataset.k); });
+show("all");
+
+const clients = new Set(WORK.map(w => w.client)).size;
+document.getElementById("facts").innerHTML = [
+  ["5 years", "writing copy and SEO content"],
+  ["100%", 'Job Success Score on Upwork. <a href="https://www.upwork.com/freelancers/amaanhussain402" target="_blank" rel="noopener">See my profile \u2197</a>'],
+  [String(WORK.length), "live samples across " + clients + " brands"],
+  ["12+ industries", "from fintech and SaaS to real estate and skincare"]
+].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join("");
+
+const EMAIL = "amaanhussain402402@gmail.com", WA = "923175055302";
+const val = id => document.getElementById(id).value.trim();
+const compose = () => {
+  const name = val("f-name"), from = val("f-from"), msg = val("f-msg");
+  const lines = ["Hi Amaan,", "", msg || "I saw your portfolio and would like to talk about a writing project.", ""];
+  if (name || from) lines.push([name, from].filter(Boolean).join(", "));
+  const text = lines.join("\n").trim();
+  const subject = "Copywriting enquiry" + (name ? " from " + name : "");
+  document.getElementById("send-wa").href = "https://wa.me/" + WA + "?text=" + encodeURIComponent(text);
+  document.getElementById("send-mail").href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(text);
+};
+const form = document.getElementById("cform");
+form.addEventListener("input", compose);
+form.addEventListener("submit", e => e.preventDefault());
+compose();
+for (const b of document.querySelectorAll(".copy")) b.addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(b.dataset.v); b.textContent = "Copied"; }
+  catch (err) { b.textContent = "Select and copy"; }
+  setTimeout(() => { b.textContent = "Copy"; }, 2000);
+});
+}
+</script>
+</body>
+</html>
